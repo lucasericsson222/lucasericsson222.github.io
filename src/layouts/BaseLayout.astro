@@ -22,12 +22,16 @@ const { frontmatter } = Astro.props
 
   </head>
   <body>
-    <Nav/> 
-    <main>
-      <div>
+    <div class="all">
+      <div class="sidebar">
+        <Nav/> 
         <slot/>
+        <Footer/>
       </div>
-    </main>
-    <Footer/>
+      <main>
+        <div>
+        </div>
+      </main>
+    </div>
   </body>
 </html>

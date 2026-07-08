@@ -31,3 +31,19 @@ Guto de sango falis el la ĉielo de la subtera urbo. La lumo de vivo estas kio �
 La ĉielo mallumas. La urbo estas for.
 
 </section>
+
+<section class="tokipona" lang="tok">
+
+kasi li tawa sike lon tawa pi laso pimeja. tenpo sama la kon ko sewi li tawa sama. tenpo mun li kama. ko tawa seli li pana seli e kasi ale. tenpo ni li tenpo mun. mun lili li ken e lukin. ken la ona li lukin sama ni: ona li wile tawa musi. lon ni li jo ala e suno. tan ni la jan li ken ala lukin. taso, tenpo ni la, pipi mute pi suno lili li pana kule e kasi kule lape. pipi ni li kama tan ma. ona li suno e tenpo mun.
+
+tenpo mun li sin ala la, ona li sin tawa jan ni. jan ni li lukin sitelen ma ni. lon ale la ona li kama e lon ni lon pini pi tenpo pali tan ni. ona li jo e len pali pimeja. lon wan la len li pali ala e ken lukin sina pi mun lili la sina ken lukin e jan. ona li tawa lon tawa pi kasi mute. ona li lukin e sewi. ona li wile lukin e ijo. mun lili li lape sama tenpo pini. 
+
+taso, jan li lukin pona tawa pipi mute pi suno lili. pipi li pali suno e nasin pi sona ala jan. jan li luka e pipi sama ni: jan wan li pali pona e jan lili. pipi mute li tawa sewi sinpin. pipi li tawa e lon ante pi lon pipi ante. tawa suli la ona li suno li ala suno. sama ni la ona li toki musi lili. mun lili en pipi li jasima e ante. jan li kama e ken ala lukin. pipi li kama e kalama ala. tenpo mun li suno ale lon tenpo kin.
+
+lukin la jan li kama lon e nasin pi suno ala. nasin ni li jo linja e poki soweli mute pi tawa ala. poki ni li jo e pipi mute pi suno lili pi wawa lili. nasin anpa kiwen li tawa sike lili lon suno pi alasa ala. jan li awen tawa. pipi li kama pona lon tenpo kama lili. tenpo ni la, jan li ken lukin e lupa kiwen. lupa li kama open tan jan. suno wawa li lon ante e nasin kiwen. taso, jan li sona. 
+
+sewi walo li jo e kon ko laso. sitelen ni li wile e ni: jan kama pona. sewi en tomo mute li utala tan ni: ona ale li wile e lukin jan. tomo ale li kepeken pali kiwen. taso, tomo li kepeken ala e kule mute. tomo li jo e selo pi luka nasa. ma ni li jo e len sitelen tawa. len ni li laso li jo e mun lili walo. nasin mute li jo e kasi mute. taso jan ale li tawa lon kasi. ona li pilin ala. jan ale li jo e poki. poki li jo e suno. sike pi kasi moli li lon insa pi kasi pona. 
+
+jan kiwen lili li moku e soweli lili nasa tawa lon ni: jan kiwen li tawa poka e jan pi len pimeja. jan li awen tawa e ma sama  
+
+</section>
